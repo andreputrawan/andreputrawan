@@ -4,11 +4,11 @@ Indie developer dari Pamekasan, Indonesia. Saya membangun aplikasi Android, web,
 
 ## Proyek pilihan
 
-- **[autoclip](https://github.com/AndorePaw/autoclip)** — Web app Python/Flask yang mengubah video panjang jadi klip vertikal 9:16 bersubtitle: transkrip otomatis dengan faster-whisper, pemilihan bagian terbaik, render dengan ffmpeg.
-- **[Monopoli Kota](https://github.com/AndorePaw/monopoli-frontend)** — Game monopoli multiplayer real-time untuk HP. Frontend satu file HTML/CSS/JS, backend Node.js + Socket.IO yang otoritatif ([monopoli-backend](https://github.com/AndorePaw/monopoli-backend)).
-- **[AnsStudio](https://github.com/AndorePaw/AnsStudio)** — Fork dari [ArchiveTune](https://github.com/rukamori/ArchiveTune), pemutar musik Android (Kotlin) dengan dukungan file lokal dan YouTube Music. Saya pelajari dan sesuaikan untuk kebutuhan sendiri; kredit penuh untuk tim upstream.
-- **[gospace / Musenatix](https://github.com/AndorePaw/gospace)** — Fork dari [fnatyx/musenatix](https://github.com/fnatyx/musenatix), aplikasi Android untuk mengelola beberapa akun Muse dalam satu tempat.
-- **[datashield-lightweight-labs](https://github.com/AndorePaw/datashield-lightweight-labs)** — Fork proyek tools privasi & keamanan AI (Next.js + MDX) dari [liuxiaomingskm](https://github.com/liuxiaomingskm/datashield-lightweight-labs).
+- **[autoclip](https://github.com/andreputrawan/autoclip)** — Web app Python/Flask yang mengubah video panjang jadi klip vertikal 9:16 bersubtitle: transkrip otomatis dengan faster-whisper, pemilihan bagian terbaik, render dengan ffmpeg.
+- **[Monopoli Kota](https://github.com/andreputrawan/monopoli-frontend)** — Game monopoli multiplayer real-time untuk HP. Frontend satu file HTML/CSS/JS, backend Node.js + Socket.IO yang otoritatif ([monopoli-backend](https://github.com/andreputrawan/monopoli-backend)).
+- **[AnsStudio](https://github.com/andreputrawan/AnsStudio)** — Fork dari [ArchiveTune](https://github.com/rukamori/ArchiveTune), pemutar musik Android (Kotlin) dengan dukungan file lokal dan YouTube Music. Saya pelajari dan sesuaikan untuk kebutuhan sendiri; kredit penuh untuk tim upstream.
+- **[gospace / Musenatix](https://github.com/andreputrawan/gospace)** — Fork dari [fnatyx/musenatix](https://github.com/fnatyx/musenatix), aplikasi Android untuk mengelola beberapa akun Muse dalam satu tempat.
+- **[datashield-lightweight-labs](https://github.com/andreputrawan/datashield-lightweight-labs)** — Fork proyek tools privasi & keamanan AI (Next.js + MDX) dari [liuxiaomingskm](https://github.com/liuxiaomingskm/datashield-lightweight-labs).
 
 Di luar GitHub saya juga membuat game, salah satunya *Lantern Merge*.
 
@@ -18,6 +18,6 @@ Kotlin · Android · Python · Flask · JavaScript · Node.js · Socket.IO · HT
 
 ## Kontak
 
-- GitHub: [@AndorePaw](https://github.com/AndorePaw)
+- GitHub: [@andreputrawan](https://github.com/andreputrawan)
 
 Bahasa: Indonesia 🇮🇩 · English
